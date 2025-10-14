@@ -2,7 +2,7 @@
 [City, State] • [your.email@example.com] • [LinkedIn Profile] • [GitHub Profile]  
 
 ---
-![Profile Picture](<img width="800" height="449" alt="image" src="https://github.com/user-attachments/assets/4d956fc9-a342-4379-b7c1-77ced923c5a4" />
+(<img width="800" height="449" alt="image" src="https://github.com/user-attachments/assets/4d956fc9-a342-4379-b7c1-77ced923c5a4" />
 
 
 ##  Professional Summary
