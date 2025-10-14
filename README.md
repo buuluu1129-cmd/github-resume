@@ -3,99 +3,149 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bat-Erdene Zorigtbaatar — Resume</title>
+  <title>Robert [Last Name] — Resume</title>
   <style>
+    :root {
+      --primary: #222;
+      --secondary: #555;
+      --accent: #007acc;
+      --bg: #fff;
+      --border: #e5e5e5;
+    }
+
     body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      margin: 0;
-      padding: 1rem 2rem;
-      color: #333;
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--primary);
+      background: var(--bg);
+      margin: 0 auto;
+      max-width: 900px;
+      padding: 2rem 2.5rem;
       line-height: 1.6;
     }
+
     header {
       display: flex;
       align-items: center;
+      gap: 1.5rem;
       margin-bottom: 2rem;
     }
+
     header img {
       border-radius: 50%;
       width: 120px;
       height: 120px;
       object-fit: cover;
-      margin-right: 1.5rem;
+      border: 2px solid var(--border);
     }
-    header .intro {
+
+    .intro {
       flex: 1;
     }
-    header .intro h1 {
+
+    .intro h1 {
       margin: 0;
       font-size: 2rem;
+      font-weight: 700;
     }
-    header .intro h2 {
-      margin: 0.2rem 0;
-      font-size: 1.2rem;
-      color: #666;
+
+    .intro h2 {
+      margin: 0.3rem 0 0.8rem;
+      color: var(--secondary);
+      font-weight: 400;
+      font-size: 1.1rem;
     }
-    header .intro .contact {
-      font-size: 0.9rem;
-      color: #555;
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 1rem;
     }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
     hr {
       border: none;
-      border-top: 1px solid #ddd;
+      border-top: 1px solid var(--border);
       margin: 2rem 0;
     }
+
     section {
-      margin-bottom: 2rem;
+      margin-bottom: 1.8rem;
     }
+
     .section-title {
       font-size: 1.3rem;
-      margin-bottom: 0.5rem;
-      border-bottom: 1px solid #ccc;
-      padding-bottom: 0.3rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 0.7rem;
+      padding-bottom: 0.2rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }
-    .job, .project, .award {
-      margin-bottom: 1.2rem;
-    }
-    .job-title {
-      font-weight: bold;
-    }
-    .job-meta {
-      font-size: 0.9rem;
-      color: #666;
-      margin-bottom: 0.3rem;
-    }
-    .job ul {
-      margin: 0.4rem 0 0.8rem 1.2rem;
-    }
-    .skills-list, .languages-list, .interests-list {
+
+    .skills-list,
+    .languages-list,
+    .interests-list {
       list-style: none;
       padding: 0;
       display: flex;
       flex-wrap: wrap;
-      gap: 0.8rem;
+      gap: 0.6rem;
     }
-    .skills-list li, .languages-list li, .interests-list li {
-      background: #f0f0f0;
-      padding: 0.3rem 0.6rem;
-      border-radius: 4px;
+
+    .skills-list li,
+    .languages-list li,
+    .interests-list li {
+      background: #f3f3f3;
+      padding: 0.35rem 0.7rem;
+      border-radius: 5px;
+      font-size: 0.9rem;
     }
+
+    .job {
+      margin-bottom: 1.2rem;
+    }
+
+    .job-title {
+      font-weight: 600;
+    }
+
+    .job-meta {
+      font-size: 0.9rem;
+      color: var(--secondary);
+      margin-bottom: 0.3rem;
+    }
+
+    ul {
+      margin: 0.4rem 0 0.8rem 1.2rem;
+    }
+
     @media print {
-      /* hide anything you don’t want in print mode, adjust margins */
-      header img { width: 90px; height: 90px; }
+      a {
+        color: black;
+      }
+      body {
+        padding: 0;
+      }
+      header img {
+        width: 90px;
+        height: 90px;
+      }
     }
   </style>
 </head>
 <body>
+
   <header>
-    <img src="profile.jpg" alt="Your Name Photo" />
+    <img src="profile.jpg" alt="Robert Headshot" />
     <div class="intro">
-      <h1>Your Name</h1>
-      <h2>Your Title / Specialization</h2>
+      <h1>Robert [Last Name]</h1>
+      <h2>Software Engineer | Full-Stack Developer</h2>
       <div class="contact">
-        City, Country • your.email@example.com • +XX XXXX XXXX  
-        <br />
-        <a href="https://linkedin.com/in/yourprofile">LinkedIn</a> • <a href="https://github.com/yourusername">GitHub</a>
+        📍 San Francisco, CA • ✉️ <a href="mailto:robert@email.com">robert@email.com</a><br>
+        🔗 <a href="https://linkedin.com/in/robert">LinkedIn</a> • <a href="https://github.com/robert">GitHub</a>
       </div>
     </div>
   </header>
@@ -103,115 +153,88 @@
   <section>
     <div class="section-title">Profile</div>
     <p>
-      A concise 2–3 sentence summary highlighting your core strengths, years of experience, domain expertise, and the impact you deliver.
+      Passionate and results-oriented software engineer with experience in developing scalable web applications, automating workflows, and improving user experiences. Skilled in modern frameworks, cloud systems, and agile collaboration.
     </p>
   </section>
 
   <section>
     <div class="section-title">Skills</div>
     <ul class="skills-list">
-      <li>HTML5 / CSS3 / Sass</li>
-      <li>JavaScript / TypeScript</li>
-      <li>React / Node.js</li>
-      <li>REST / GraphQL</li>
-      <li>Git / GitHub</li>
-      <li>Unit Testing</li>
-    </ul>
-  </section>
-
-  <section>
-    <div class="section-title">Certifications</div>
-    <div class="cert">
-      <strong>Certified Web Professional</strong> — WebCert Institute, 2023  
-    </div>
-    <div class="cert">
-      <strong>Google Analytics Individual Qualification</strong> — Google, 2022  
-    </div>
-  </section>
-
-  <section>
-    <div class="section-title">Languages</div>
-    <ul class="languages-list">
-      <li>English — Native</li>
-      <li>Mandarin — Professional</li>
-    </ul>
-  </section>
-
-  <section>
-    <div class="section-title">Interests</div>
-    <ul class="interests-list">
-      <li>Running</li>
-      <li>Coffee</li>
-      <li>Games</li>
-      <li>Photography</li>
+      <li>JavaScript (ES6+)</li>
+      <li>TypeScript</li>
+      <li>React / Next.js</li>
+      <li>Node.js / Express</li>
+      <li>Python / Django</li>
+      <li>REST APIs</li>
+      <li>SQL / MongoDB</li>
+      <li>Git / Docker</li>
+      <li>AWS / Vercel</li>
     </ul>
   </section>
 
   <section>
     <div class="section-title">Experience</div>
+
     <div class="job">
-      <div class="job-title">Senior Front-End Engineer (Full-time)</div>
-      <div class="job-meta">Acme Corp • San Francisco, CA • 2022 – Present</div>
+      <div class="job-title">Software Engineer</div>
+      <div class="job-meta">Acme Corp | Remote | 2023 – Present</div>
       <ul>
-        <li>Led redesign of the customer dashboard (React + TypeScript), improving task completion time by 28%.</li>
-        <li>Introduced a shared component library and accessibility guidelines, reducing UI defects by 40%.</li>
-        <li>Mentored 4 developers; established CI checks for performance budgets and a11y.</li>
+        <li>Developed and maintained internal dashboards with React and Node.js, increasing operational efficiency by 30%.</li>
+        <li>Implemented CI/CD pipelines on GitHub Actions and AWS, cutting deployment time by 40%.</li>
       </ul>
     </div>
+
     <div class="job">
-      <div class="job-title">Front-End Engineer</div>
-      <div class="job-meta">StartupXYZ • Remote • 2020 – 2022</div>
+      <div class="job-title">Full-Stack Developer</div>
+      <div class="job-meta">TechLabs | San Francisco, CA | 2021 – 2023</div>
       <ul>
-        <li>Built a real-time analytics console using Next.js and WebSockets; brought page TTI below 1.5s.</li>
-        <li>Collaborated with designers to add dark mode and theming; boosted retention by 12%.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="job-title">Web Developer (Intern)</div>
-      <div class="job-meta">Bright Agency • Taipei • 2019 – 2020</div>
-      <ul>
-        <li>Prototyped marketing microsites and A/B tests; improved CTR by 9%.</li>
+        <li>Created RESTful APIs and front-end interfaces using TypeScript and Next.js.</li>
+        <li>Improved API response times by 20% through database indexing and query optimization.</li>
       </ul>
     </div>
   </section>
 
   <section>
     <div class="section-title">Projects</div>
-    <div class="project">
-      <strong>Open-Source UI Kit</strong> — <a href="https://github.com/yourusername/ui-kit">github.com/yourusername/ui-kit</a>  
-      <br />
-      TypeScript, Storybook  
+    <div class="job">
+      <div class="job-title">Personal Portfolio</div>
+      <div class="job-meta"><a href="https://robert.github.io">robert.github.io</a></div>
       <ul>
-        <li>Reusable, accessible components with 2k+ weekly downloads.</li>
-        <li>Set up visual regression tests and theming tokens.</li>
-      </ul>
-    </div>
-    <div class="project">
-      <strong>Personal Portfolio</strong> — <a href="https://yourname.dev">yourname.dev</a>  
-      <br />
-      Next.js, MDX  
-      <ul>
-        <li>Showcases case studies and writing; Lighthouse 100/100/100/100.</li>
+        <li>Developed a responsive, modern portfolio using React and GitHub Pages.</li>
+        <li>Showcases professional experience, projects, and achievements in a single-page layout.</li>
       </ul>
     </div>
   </section>
 
   <section>
     <div class="section-title">Education</div>
-    <div class="edu">
-      <strong>B.S. in Computer Science</strong> — Asia University, Taichung, 2016 – 2020  
-      <br />
-      Graduated with Honors; Chair of Coding Club
-    </div>
+    <p><strong>B.S. in Computer Science</strong> — University of California, Berkeley (2021)</p>
   </section>
 
   <section>
-    <div class="section-title">Awards</div>
-    <div class="award">
-      <strong>Winner – Hackathon 2023</strong>  
-      Best UX Solution among 120+ teams.
-    </div>
+    <div class="section-title">Certifications</div>
+    <p>• AWS Certified Developer – Associate (2024)</p>
+    <p>• Google Cloud Fundamentals (2023)</p>
   </section>
+
+  <section>
+    <div class="section-title">Languages</div>
+    <ul class="languages-list">
+      <li>English (Fluent)</li>
+      <li>Spanish (Intermediate)</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-title">Interests</div>
+    <ul class="interests-list">
+      <li>Open-source contribution</li>
+      <li>Machine learning</li>
+      <li>UI/UX design</li>
+      <li>Cycling</li>
+    </ul>
+  </section>
+
 </body>
 </html>
 
