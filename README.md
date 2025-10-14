@@ -2,7 +2,8 @@
 [City, State] • [your.email@example.com] • [LinkedIn Profile] • [GitHub Profile]  
 
 ---
-![Profile Picture](https://github.com/robert-dev/resume/blob/main/profile.jpg?raw=true)
+![Profile Picture](<img width="800" height="449" alt="image" src="https://github.com/user-attachments/assets/4d956fc9-a342-4379-b7c1-77ced923c5a4" />
+https://github.com/robert-dev/resume/blob/main/profile.jpg?raw=true)
 
 ##  Professional Summary
 Results-driven [Your Job Title or Field, e.g., Software Engineer / Data Analyst] with a strong background in [key skills or industry]. Passionate about building efficient, scalable solutions and collaborating across teams to deliver impactful results. Adept at solving complex problems and continuously improving workflows through innovation and technology.
